@@ -37,8 +37,6 @@ Make changes according to you choice in html file.
 
 
 
-<img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/9317ec80-d448-4682-a618-3d084addebab">
-
 
 
 
