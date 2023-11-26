@@ -1,7 +1,11 @@
 Welcome to the 7376221SE138 wiki!
+
 Download and install node.js 
+
 Set up node.js
+
 Enter the first command as "node -v" in the command prompt
+
 Enter the next command as "npm -v" in the command prompt
 
 The image is attached below
