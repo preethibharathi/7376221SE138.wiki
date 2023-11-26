@@ -13,4 +13,12 @@ Working on a sample test program in nodejs and running it on the local host port
 
 <img width="328" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/170706c3-faa0-41da-b6e0-86c0e7ea2c22">
 
+Create a file for angular
+
+Install angular packages
+
+
+<img width="735" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/bba8c5dd-6538-4d0c-82cf-9a45d14d3b44">
+
+
 
