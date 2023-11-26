@@ -21,8 +21,13 @@ Create a file for angular
 
 Install angular packages
 
+Install ng version
+
 
 <img width="735" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/bba8c5dd-6538-4d0c-82cf-9a45d14d3b44">
+
+
+Make changes according to you choice in html file.
 
 
 <img width="959" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/32f9622b-74d3-46b5-bd58-61c4cb5b9aba">
