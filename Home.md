@@ -33,6 +33,14 @@ Make changes according to you choice in html file.
 <img width="959" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/32f9622b-74d3-46b5-bd58-61c4cb5b9aba">
 
 
+<img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/3e92b8a2-9079-4b29-8a90-a9ca4d413250">
+
+
+
+<img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/9317ec80-d448-4682-a618-3d084addebab">
+
+
+
 
 
 
