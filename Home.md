@@ -48,10 +48,15 @@ The output is attached below :
 <img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/3e92b8a2-9079-4b29-8a90-a9ca4d413250">
 
 
+Download and install Mongodb in your system.
 
 <img width="922" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/22a0d223-bb1e-4fc2-948f-4d53b6921ad7">
 
 
+
+Create a database with the regnumber.
+
+Perform some command in the database.
 
 
 <img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/40b80122-1876-47ca-916e-f0e75fbf2d4e">
