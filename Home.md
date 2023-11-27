@@ -78,6 +78,10 @@ Perform some command in the database.
 ![image](https://github.com/preethibharathi/7376221SE138/assets/126241172/8dd9c842-b26e-4957-a632-f60555bced36)
 
 
+![image](https://github.com/preethibharathi/7376221SE138/assets/126241172/124787bb-3d85-49e3-8841-456bcb705eb1)
+
+
+
 
 
 
