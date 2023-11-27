@@ -49,7 +49,8 @@ The output is attached below :
 
 
 
-![image](https://github.com/preethibharathi/7376221SE138/assets/126241172/13653fd5-23a3-4eee-91c3-71a8630bc71c)
+<img width="922" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/22a0d223-bb1e-4fc2-948f-4d53b6921ad7">
+
 
 
 
