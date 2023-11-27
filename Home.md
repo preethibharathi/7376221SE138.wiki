@@ -64,7 +64,7 @@ Perform some command in the database.
 
 <img width="598" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/7c538e48-aa3b-4382-8b2b-cd5ef9af7277">
 
-
+Connecting server to the database.
 
 ![image](https://github.com/preethibharathi/7376221SE138/assets/126241172/8b18e8fa-cdd5-4912-b4b5-55d6ec6a86f6)
 
