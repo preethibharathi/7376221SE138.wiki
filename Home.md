@@ -29,8 +29,20 @@ Install ng version
 
 Make changes according to you choice in html file.
 
+The output screen is attached below :
+
 
 <img width="959" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/32f9622b-74d3-46b5-bd58-61c4cb5b9aba">
+
+
+
+Create a folder named "4_expressjs" under the folder "MEAN STACK"
+
+Create a file named index.js for expressjs
+
+Run a program using the sample code
+
+The output is attached below :
 
 
 <img width="960" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/3e92b8a2-9079-4b29-8a90-a9ca4d413250">
