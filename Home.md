@@ -65,6 +65,10 @@ Perform some command in the database.
 <img width="598" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/7c538e48-aa3b-4382-8b2b-cd5ef9af7277">
 
 
+<img width="547" alt="image" src="https://github.com/preethibharathi/7376221SE138/assets/126241172/35cc2ceb-c5e6-47b4-8c68-ee337ade77bb">
+
+
+
 
 
 
